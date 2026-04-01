@@ -1,0 +1,13 @@
+C:\Users\305-10\Desktop\Pavlov PR-23\pr14_3_5_Pavlov\bin\Debug\pr14_3_5_Pavlov.exe.config
+C:\Users\305-10\Desktop\Pavlov PR-23\pr14_3_5_Pavlov\bin\Debug\pr14_3_5_Pavlov.exe
+C:\Users\305-10\Desktop\Pavlov PR-23\pr14_3_5_Pavlov\bin\Debug\pr14_3_5_Pavlov.pdb
+C:\Users\305-10\Desktop\Pavlov PR-23\pr14_3_5_Pavlov\obj\Debug\pr14_3_5_Pavlov.csproj.AssemblyReference.cache
+C:\Users\305-10\Desktop\Pavlov PR-23\pr14_3_5_Pavlov\obj\Debug\pr14_3_5_Pavlov.Form1.resources
+C:\Users\305-10\Desktop\Pavlov PR-23\pr14_3_5_Pavlov\obj\Debug\pr14_3_5_Pavlov.FormTask3.resources
+C:\Users\305-10\Desktop\Pavlov PR-23\pr14_3_5_Pavlov\obj\Debug\pr14_3_5_Pavlov.FormTask4.resources
+C:\Users\305-10\Desktop\Pavlov PR-23\pr14_3_5_Pavlov\obj\Debug\pr14_3_5_Pavlov.Properties.Resources.resources
+C:\Users\305-10\Desktop\Pavlov PR-23\pr14_3_5_Pavlov\obj\Debug\pr14_3_5_Pavlov.csproj.GenerateResource.cache
+C:\Users\305-10\Desktop\Pavlov PR-23\pr14_3_5_Pavlov\obj\Debug\pr14_3_5_Pavlov.csproj.CoreCompileInputs.cache
+C:\Users\305-10\Desktop\Pavlov PR-23\pr14_3_5_Pavlov\obj\Debug\pr14_3_5_Pavlov.exe
+C:\Users\305-10\Desktop\Pavlov PR-23\pr14_3_5_Pavlov\obj\Debug\pr14_3_5_Pavlov.pdb
+C:\Users\305-10\Desktop\Pavlov PR-23\pr14_3_5_Pavlov\obj\Debug\pr14_3_5_Pavlov.FormTask5.resources
